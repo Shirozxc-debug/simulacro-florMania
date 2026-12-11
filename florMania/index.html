@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlorManía</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+    <!-- Barra de la navegación superior -->
+    <header class="navbar">
+        <div class="nav-container">
+            <h1 class="logo"><span class="logo-white">Flor</span>Manía</h1>
+            <nav class="nav-links">
+                <a href="#" id="envia-flores">Envía Flores</a>
+                <a href="#">Nosotros</a>
+                <button id="btn-login" class="btn-login">Iniciar Sesión</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Barra de las categorías -->
+    <div class="categories-bar">
+        <ul class="categories-list">
+            <li><a href="#">Girasoles</a></li>
+            <li><a href="#">Rosas</a></li>
+            <li><a href="#">Claveles</a></li>
+            <li><a href="#">Tulipanes</a></li>
+            <li><a href="#">Orquídeas</a></li>
+            <li><a href="#">Margaritas</a></li>
+        </ul>
+    </div>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <section class="hero">
+            <h2>Flor del Mes</h2>
+            <img src="static/images/flor-del-mes.jpg" alt="Flor del Mes" class="banner-img">
+        </section>
+
+        <section class="catalog">
+            <div class="catalog-header">
+                <p>Mostrando <strong>50 resultados</strong></p>
+                <a href="#" class="ver-mas">Ver más Flores</a>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Tarjeta 1 -->
+                <article class="card">
+                    <img src="static/images/ramo-de-rosas.jpg" alt="Ramo de Rosas">
+                    <div class="card-info">
+                        <div>
+                            <p class="product-name">Ramo de Rosas</p>
+                            <p class="price">$40.00</p>
+                        </div>
+                        <button class="btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="card">
+                    <img src="static/images/arreglo-tulipanes.jpg" alt="Arreglo Tulipanes">
+                    <div class="card-info">
+                        <div>
+                            <p class="product-name">Arreglo Tulipanes</p>
+                            <p class="price">$50.00</p>
+                        </div>
+                        <button class="btn-comprar">Comprar</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article class="card">
+                    <img src="static/images/bouquet-lirios.jpg" alt="Bouquet Lirios">
+                    <div class="card-info">
+                        <div>
+                            <p class="product-name">Bouquet Lirios</p>
+                            <p class="price">$25.00</p>
+                        </div>
+                        <button class="btn-comprar">Comprar</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-bar"></footer>
+
+    <script src="static/js/script.js"></script>
+</body>
+</html>
